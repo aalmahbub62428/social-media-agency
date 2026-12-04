@@ -1,0 +1,707 @@
+{
+    "settings": {
+        "announcement": "Now booking new brands for next quarter",
+        "announcement_cta": "Get a free audit",
+        "brand_name": "Loudloop",
+        "budget_max": "500000",
+        "budget_min": "10000",
+        "budget_start": "80000",
+        "color_ink": "#140F45",
+        "color_mint": "#41E2A6",
+        "color_pink": "#FF4D8D",
+        "color_primary": "#3A2BE8",
+        "color_yellow": "#FFCB3D",
+        "contact_address": "Dhaka, Bangladesh",
+        "contact_email": "hello@example.com",
+        "contact_phone": "+880 1XXX-XXXXXX",
+        "currency": "৳",
+        "demo_notice": "Sample content: names, numbers and reviews on this page are placeholders.",
+        "footer_cta": "Start a project",
+        "footer_text": "A social-first marketing team for brands that want to be talked about.",
+        "form_success": "Request sent. We will reply by email.",
+        "hero_cta": "Book a free call",
+        "hero_cta2": "See our work",
+        "hero_proof": "Free 30 minute consultation, no contract needed",
+        "hero_subtitle": "We plan, shoot, post, reply and run the ads, so your social pages bring in real customers and not just likes.",
+        "hero_title": "Make them stop scrolling for",
+        "hero_words": "your brand, your story, your launch, your offer",
+        "logo": "",
+        "nav_cta": "Get a proposal",
+        "planner_note": "A rough estimate from average rates. Real results depend on creative, audience and season.",
+        "seo_description": "Strategy, content, community and paid social from one team.",
+        "seo_title": "Loudloop | Social media marketing agency"
+    },
+    "sections": [
+        {
+            "key": "logos",
+            "title": "Teams we work with",
+            "subtitle": ""
+        },
+        {
+            "key": "stats",
+            "title": "What changes after we take over",
+            "subtitle": "Sample figures. Put your own measured results here."
+        },
+        {
+            "key": "problems",
+            "title": "What is not working right now?",
+            "subtitle": "Pick the closest one. You will see the usual cause and how we fix it."
+        },
+        {
+            "key": "services",
+            "title": "Everything your pages need, under one roof",
+            "subtitle": "Filter by the kind of help you are looking for."
+        },
+        {
+            "key": "cases",
+            "title": "Work that moved the numbers",
+            "subtitle": "Sample case studies showing how your results will appear."
+        },
+        {
+            "key": "steps",
+            "title": "From first call to monthly growth",
+            "subtitle": "Four stages, each with a clear output."
+        },
+        {
+            "key": "channels",
+            "title": "Plan your ad budget",
+            "subtitle": "Move the slider and compare channels."
+        },
+        {
+            "key": "duties",
+            "title": "What we handle and what stays with you",
+            "subtitle": "No surprises after you sign."
+        },
+        {
+            "key": "features",
+            "title": "Why brands stay with us",
+            "subtitle": ""
+        },
+        {
+            "key": "team",
+            "title": "The people behind your pages",
+            "subtitle": ""
+        },
+        {
+            "key": "testimonials",
+            "title": "What clients say",
+            "subtitle": "Placeholder reviews. Add real ones with permission."
+        },
+        {
+            "key": "posts",
+            "title": "Fresh from our notebook",
+            "subtitle": ""
+        },
+        {
+            "key": "faqs",
+            "title": "Questions before you reach out",
+            "subtitle": ""
+        },
+        {
+            "key": "contact",
+            "title": "Tell us where you want to grow",
+            "subtitle": "Three short steps. Contact details come last."
+        }
+    ],
+    "nav_links": [
+        {
+            "id": 1,
+            "label": "Services",
+            "href": "#services"
+        },
+        {
+            "id": 2,
+            "label": "Work",
+            "href": "#cases"
+        },
+        {
+            "id": 3,
+            "label": "Process",
+            "href": "#steps"
+        },
+        {
+            "id": 4,
+            "label": "Planner",
+            "href": "#channels"
+        },
+        {
+            "id": 5,
+            "label": "FAQ",
+            "href": "#faqs"
+        }
+    ],
+    "hero_posts": [
+        {
+            "id": 1,
+            "handle": "yourbrand",
+            "platform": "Instagram",
+            "caption": "Launch day. The first batch is live.",
+            "likes": 12840,
+            "comments": 386,
+            "image": "",
+            "color": "pink"
+        },
+        {
+            "id": 2,
+            "handle": "yourcafe",
+            "platform": "TikTok",
+            "caption": "POV: the queue before we even open",
+            "likes": 48200,
+            "comments": 1204,
+            "image": "",
+            "color": "yellow"
+        },
+        {
+            "id": 3,
+            "handle": "yourstore",
+            "platform": "Facebook",
+            "caption": "Weekend offer, explained in 15 seconds",
+            "likes": 7360,
+            "comments": 219,
+            "image": "",
+            "color": "mint"
+        },
+        {
+            "id": 4,
+            "handle": "yourstudio",
+            "platform": "LinkedIn",
+            "caption": "What 90 days of consistent posting taught us",
+            "likes": 3120,
+            "comments": 147,
+            "image": "",
+            "color": "blue"
+        }
+    ],
+    "logos": [
+        {
+            "id": 1,
+            "name": "Demo Brand A",
+            "image": ""
+        },
+        {
+            "id": 2,
+            "name": "Sample Foods",
+            "image": ""
+        },
+        {
+            "id": 3,
+            "name": "Test Retail",
+            "image": ""
+        },
+        {
+            "id": 4,
+            "name": "Example Tech",
+            "image": ""
+        },
+        {
+            "id": 5,
+            "name": "Mock Fashion",
+            "image": ""
+        },
+        {
+            "id": 6,
+            "name": "Placeholder Bank",
+            "image": ""
+        },
+        {
+            "id": 7,
+            "name": "Demo Travel",
+            "image": ""
+        }
+    ],
+    "stats": [
+        {
+            "id": 1,
+            "value": 180,
+            "prefix": "+",
+            "suffix": "%",
+            "label": "Reach",
+            "note": "average lift in 6 months (sample)"
+        },
+        {
+            "id": 2,
+            "value": 3.2,
+            "prefix": "",
+            "suffix": "x",
+            "label": "Engagement",
+            "note": "compared with the starting month (sample)"
+        },
+        {
+            "id": 3,
+            "value": 42,
+            "prefix": "-",
+            "suffix": "%",
+            "label": "Cost per lead",
+            "note": "after creative testing (sample)"
+        },
+        {
+            "id": 4,
+            "value": 24,
+            "prefix": "",
+            "suffix": "h",
+            "label": "Reply window",
+            "note": "for comments and messages (sample)"
+        }
+    ],
+    "problems": [
+        {
+            "id": 1,
+            "question": "Posts get likes but no sales",
+            "cause": "Content is made for applause. There is no offer, no path to buy and no tracking.",
+            "fix": "We map each post to a step in the buying journey, add tracking and retarget warm viewers.",
+            "service": "Paid social and funnels",
+            "proof_value": "2.4x",
+            "proof_label": "return on ad spend, sample"
+        },
+        {
+            "id": 2,
+            "question": "Nobody has time to post",
+            "cause": "Social is one job among ten, so the page goes quiet for weeks.",
+            "fix": "A monthly calendar, approved in one sitting, then published and monitored by us.",
+            "service": "Page management",
+            "proof_value": "20",
+            "proof_label": "posts a month, sample"
+        },
+        {
+            "id": 3,
+            "question": "Content looks like everyone else",
+            "cause": "Stock templates and trends copied a week late.",
+            "fix": "Monthly shoot days and a visual style that is recognisably yours.",
+            "service": "Content studio",
+            "proof_value": "12",
+            "proof_label": "short videos a month, sample"
+        },
+        {
+            "id": 4,
+            "question": "Messages pile up unanswered",
+            "cause": "No owner for the inbox and no rule for urgent cases.",
+            "fix": "Reply guides, response times and an escalation path to your team.",
+            "service": "Community care",
+            "proof_value": "< 1h",
+            "proof_label": "first reply in work hours, sample"
+        },
+        {
+            "id": 5,
+            "question": "We cannot tell what is working",
+            "cause": "Reports stop at reach and nobody agreed on a goal.",
+            "fix": "Goals set on day one and a monthly report that ends with decisions.",
+            "service": "Reporting",
+            "proof_value": "1",
+            "proof_label": "clear dashboard, sample"
+        }
+    ],
+    "services": [
+        {
+            "id": 1,
+            "title": "Social strategy",
+            "category": "Organic",
+            "summary": "A plan for who to reach, what to say and where to say it.",
+            "deliverables": "Audience research\nContent pillars\nMonthly goals",
+            "icon": "strategy",
+            "image": "",
+            "href": "#contact"
+        },
+        {
+            "id": 2,
+            "title": "Content production",
+            "category": "Studio",
+            "summary": "Photos, reels and graphics made for each platform.",
+            "deliverables": "Shoot days\nShort video editing\nCaptions in Bangla and English",
+            "icon": "content",
+            "image": "",
+            "href": "#contact"
+        },
+        {
+            "id": 3,
+            "title": "Community management",
+            "category": "Organic",
+            "summary": "Every comment and message answered in your voice.",
+            "deliverables": "Inbox handling\nReply guide\nCrisis escalation",
+            "icon": "community",
+            "image": "",
+            "href": "#contact"
+        },
+        {
+            "id": 4,
+            "title": "Paid advertising",
+            "category": "Paid",
+            "summary": "Meta, TikTok and Google campaigns tested every week.",
+            "deliverables": "Campaign setup\nCreative testing\nRetargeting",
+            "icon": "ads",
+            "image": "",
+            "href": "#contact"
+        },
+        {
+            "id": 5,
+            "title": "Influencer campaigns",
+            "category": "Paid",
+            "summary": "Creators who fit your buyers, briefed and tracked.",
+            "deliverables": "Creator shortlist\nContracts and briefs\nResult tracking",
+            "icon": "influencer",
+            "image": "",
+            "href": "#contact"
+        },
+        {
+            "id": 6,
+            "title": "Video and reels",
+            "category": "Studio",
+            "summary": "Scripts, shooting and editing for vertical video.",
+            "deliverables": "Hooks and scripts\nOn-location shoot\nSubtitles",
+            "icon": "video",
+            "image": "",
+            "href": "#contact"
+        },
+        {
+            "id": 7,
+            "title": "Search and discovery",
+            "category": "Organic",
+            "summary": "Get found inside social search and on Google.",
+            "deliverables": "Profile optimisation\nKeyword captions\nLocal listings",
+            "icon": "search",
+            "image": "",
+            "href": "#contact"
+        },
+        {
+            "id": 8,
+            "title": "Analytics and reporting",
+            "category": "Paid",
+            "summary": "Numbers tied to your goals, explained in plain words.",
+            "deliverables": "Tracking setup\nLive dashboard\nMonthly review",
+            "icon": "report",
+            "image": "",
+            "href": "#contact"
+        }
+    ],
+    "cases": [
+        {
+            "id": 1,
+            "client": "Demo Brand A",
+            "industry": "Fashion",
+            "title": "Turning a quiet page into a weekly drop that sells out",
+            "metric1_value": "+310%",
+            "metric1_label": "profile visits (sample)",
+            "metric2_value": "4.1x",
+            "metric2_label": "ad return (sample)",
+            "image": "",
+            "color": "pink",
+            "href": "#contact"
+        },
+        {
+            "id": 2,
+            "client": "Sample Foods",
+            "industry": "Restaurant",
+            "title": "One reel format that filled weekday tables",
+            "metric1_value": "1.8M",
+            "metric1_label": "video views (sample)",
+            "metric2_value": "+64%",
+            "metric2_label": "bookings (sample)",
+            "image": "",
+            "color": "yellow",
+            "href": "#contact"
+        },
+        {
+            "id": 3,
+            "client": "Example Tech",
+            "industry": "Software",
+            "title": "LinkedIn content that opened sales conversations",
+            "metric1_value": "126",
+            "metric1_label": "qualified leads (sample)",
+            "metric2_value": "-38%",
+            "metric2_label": "cost per lead (sample)",
+            "image": "",
+            "color": "mint",
+            "href": "#contact"
+        },
+        {
+            "id": 4,
+            "client": "Mock Travel",
+            "industry": "Travel",
+            "title": "A creator trip that sold the off season",
+            "metric1_value": "52",
+            "metric1_label": "creators posts (sample)",
+            "metric2_value": "2.7x",
+            "metric2_label": "enquiries (sample)",
+            "image": "",
+            "color": "blue",
+            "href": "#contact"
+        }
+    ],
+    "steps": [
+        {
+            "id": 1,
+            "title": "Listen and audit",
+            "detail": "We study your pages, competitors and past ads, then agree on one goal that matters.",
+            "duration": "Week 1"
+        },
+        {
+            "id": 2,
+            "title": "Plan the calendar",
+            "detail": "Content pillars, posting rhythm, ad budget and who approves what.",
+            "duration": "Week 2"
+        },
+        {
+            "id": 3,
+            "title": "Produce and publish",
+            "detail": "Shoot, design, write, schedule and answer the audience daily.",
+            "duration": "Week 3 onward"
+        },
+        {
+            "id": 4,
+            "title": "Measure and scale",
+            "detail": "Keep what works, drop what does not and move budget to winners.",
+            "duration": "Every month"
+        }
+    ],
+    "channels": [
+        {
+            "id": 1,
+            "name": "Facebook",
+            "cost_per_1000": 110,
+            "engagement_rate": 3.1,
+            "click_rate": 1.2
+        },
+        {
+            "id": 2,
+            "name": "Instagram",
+            "cost_per_1000": 140,
+            "engagement_rate": 4.4,
+            "click_rate": 0.9
+        },
+        {
+            "id": 3,
+            "name": "TikTok",
+            "cost_per_1000": 90,
+            "engagement_rate": 6.2,
+            "click_rate": 0.8
+        },
+        {
+            "id": 4,
+            "name": "LinkedIn",
+            "cost_per_1000": 650,
+            "engagement_rate": 2.3,
+            "click_rate": 0.6
+        },
+        {
+            "id": 5,
+            "name": "YouTube",
+            "cost_per_1000": 180,
+            "engagement_rate": 2,
+            "click_rate": 0.7
+        }
+    ],
+    "duties": [
+        {
+            "id": 1,
+            "stage": "Plan",
+            "we_do": "Research, strategy, calendar and targets.",
+            "you_do": "Business goals and final sign off."
+        },
+        {
+            "id": 2,
+            "stage": "Create",
+            "we_do": "Ideas, shoots, editing, design and copy.",
+            "you_do": "Product facts and access to your people or place."
+        },
+        {
+            "id": 3,
+            "stage": "Publish",
+            "we_do": "Scheduling, replies, ads and creator outreach.",
+            "you_do": "Answers only you can give, such as refunds."
+        },
+        {
+            "id": 4,
+            "stage": "Report",
+            "we_do": "Monthly results, lessons and next steps.",
+            "you_do": "The decision to keep, change or expand."
+        }
+    ],
+    "features": [
+        {
+            "id": 1,
+            "title": "One team, no handoffs",
+            "detail": "Strategist, designer, editor and ad buyer work from the same board."
+        },
+        {
+            "id": 2,
+            "title": "Reports you can read",
+            "detail": "Every month ends with what happened, why, and what we do next."
+        },
+        {
+            "id": 3,
+            "title": "You own your accounts",
+            "detail": "Pages, ad accounts and files stay in your name."
+        },
+        {
+            "id": 4,
+            "title": "Bangla first, global ready",
+            "detail": "Content written the way your audience actually talks."
+        },
+        {
+            "id": 5,
+            "title": "Flexible plans",
+            "detail": "Start with one service and add more when it earns its place."
+        },
+        {
+            "id": 6,
+            "title": "Fast approvals",
+            "detail": "Preview and approve the whole month in one place."
+        }
+    ],
+    "team": [
+        {
+            "id": 1,
+            "name": "Team member one",
+            "role": "Strategy lead",
+            "image": "",
+            "profile_url": ""
+        },
+        {
+            "id": 2,
+            "name": "Team member two",
+            "role": "Creative director",
+            "image": "",
+            "profile_url": ""
+        },
+        {
+            "id": 3,
+            "name": "Team member three",
+            "role": "Paid media lead",
+            "image": "",
+            "profile_url": ""
+        },
+        {
+            "id": 4,
+            "name": "Team member four",
+            "role": "Community manager",
+            "image": "",
+            "profile_url": ""
+        }
+    ],
+    "testimonials": [
+        {
+            "id": 1,
+            "quote": "Sample review: describe the problem the client had before working with you.",
+            "name": "Client name",
+            "company": "Company",
+            "rating": 5,
+            "image": ""
+        },
+        {
+            "id": 2,
+            "quote": "Sample review: describe what changed after the first three months.",
+            "name": "Client name",
+            "company": "Company",
+            "rating": 5,
+            "image": ""
+        },
+        {
+            "id": 3,
+            "quote": "Sample review: describe how your team communicates and delivers.",
+            "name": "Client name",
+            "company": "Company",
+            "rating": 5,
+            "image": ""
+        },
+        {
+            "id": 4,
+            "quote": "Sample review: add a result the client has agreed to share.",
+            "name": "Client name",
+            "company": "Company",
+            "rating": 5,
+            "image": ""
+        }
+    ],
+    "posts": [
+        {
+            "id": 1,
+            "title": "How to write a first line that stops the thumb",
+            "category": "Content",
+            "excerpt": "A simple way to plan hooks before you shoot anything.",
+            "image": "",
+            "href": "#"
+        },
+        {
+            "id": 2,
+            "title": "What to check before boosting a post",
+            "category": "Paid ads",
+            "excerpt": "Goal, audience, creative and tracking, in that order.",
+            "image": "",
+            "href": "#"
+        },
+        {
+            "id": 3,
+            "title": "Building a reply guide for your inbox",
+            "category": "Community",
+            "excerpt": "Set the tone and the escalation path once.",
+            "image": "",
+            "href": "#"
+        }
+    ],
+    "faqs": [
+        {
+            "id": 1,
+            "question": "Which platforms do you work on?",
+            "answer": "Facebook, Instagram, TikTok, LinkedIn and YouTube. We start with the ones your buyers use."
+        },
+        {
+            "id": 2,
+            "question": "Is ad spend included in the fee?",
+            "answer": "No. Ad spend is paid to the platform and listed separately in your proposal."
+        },
+        {
+            "id": 3,
+            "question": "How long before we see results?",
+            "answer": "Reply times and consistency improve in the first weeks. Sales effects usually need a few months of testing."
+        },
+        {
+            "id": 4,
+            "question": "Can you work with our in-house team?",
+            "answer": "Yes. We can run everything or only the parts your team cannot cover."
+        },
+        {
+            "id": 5,
+            "question": "Do you guarantee results?",
+            "answer": "No one can honestly guarantee social results. We commit to agreed goals and open reporting."
+        }
+    ],
+    "budgets": [
+        {
+            "id": 1,
+            "label": "Under ৳30,000 a month"
+        },
+        {
+            "id": 2,
+            "label": "৳30,000 to ৳80,000"
+        },
+        {
+            "id": 3,
+            "label": "৳80,000 to ৳2,00,000"
+        },
+        {
+            "id": 4,
+            "label": "Above ৳2,00,000"
+        }
+    ],
+    "socials": [
+        {
+            "id": 1,
+            "name": "Facebook",
+            "url": "https://facebook.com"
+        },
+        {
+            "id": 2,
+            "name": "Instagram",
+            "url": "https://instagram.com"
+        },
+        {
+            "id": 3,
+            "name": "LinkedIn",
+            "url": "https://linkedin.com"
+        },
+        {
+            "id": 4,
+            "name": "YouTube",
+            "url": "https://youtube.com"
+        }
+    ]
+}
